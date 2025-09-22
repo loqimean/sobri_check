@@ -182,7 +182,7 @@ GEM
       pp (>= 0.6.0)
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
-    json (2.13.2)
+    json (2.15.0)
     kamal (2.7.0)
       activesupport (>= 7.0)
       base64 (~> 0.2)
@@ -220,7 +220,7 @@ GEM
       net-imap
       net-pop
       net-smtp
-    marcel (1.0.4)
+    marcel (1.1.0)
     meta-tags (2.22.1)
       actionpack (>= 6.0.0, < 8.1)
     method_source (1.1.0)
@@ -401,7 +401,7 @@ GEM
       lint_roller (~> 1.1)
       rubocop (~> 1.72, >= 1.72.1)
     ruby-progressbar (1.13.0)
-    ruby_llm (1.5.1)
+    ruby_llm (1.8.1)
       base64
       event_stream_parser (~> 1)
       faraday (>= 1.10.0)
@@ -548,7 +548,7 @@ DEPENDENCIES
   rubocop-rails
   rubocop-rails-omakase
   rubocop-rspec
-  ruby_llm (~> 1.5.1)
+  ruby_llm (~> 1.8.1)
   shoulda-matchers (~> 5.0)
   simple_form!
   simplecov
